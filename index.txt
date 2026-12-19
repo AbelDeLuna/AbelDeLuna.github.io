@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Abel de Luna</title>
+<meta name="claude:search" content="A one-page personal website and resume for a software QA and test automation engineer. It opens with a dark test-run panel listing career highlights as passing checks, then shows experience, skills, education and recent GitHub projects. Also called a portfolio or online CV.">
+<meta name="description" content="Abel de Luna, Software QA and Development Test Engineer in Seattle. Test automation, CI/CD and LLM-driven workflows.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#101418);--ink:light-dark(#101418,#eef1f4);--mute:light-dark(#4a5560,#a7b0b9);--line:light-dark(#dfe4e8,#2a3138);--y:#ffd84a;--panel:#101418;--ok:#3ddc84}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Manrope,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit;text-decoration-color:var(--y);text-decoration-thickness:3px;text-underline-offset:3px}
+a:hover{background:var(--y);color:#101418}
+a:focus-visible{outline:3px solid var(--y);outline-offset:2px}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+nav{display:flex;flex-wrap:wrap;gap:6px 22px;align-items:center;padding:18px 0;font-weight:600}
+nav b{margin-right:auto;font-weight:800;font-size:18px}
+nav a{text-decoration:none}
+header{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:40px;align-items:center;padding:36px 0 56px}
+h1{font-size:clamp(36px,6vw,54px);line-height:1.05;margin:0 0 14px;font-weight:800}
+.lead{font-size:18px;color:var(--mute);max-width:34em;margin:0 0 22px}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border:2px solid var(--ink);border-radius:8px;font-weight:700;text-decoration:none}
+.btn.p{background:var(--y);border-color:var(--y);color:#101418}
+.run{background:var(--panel);color:#e6edf3;border-radius:14px;padding:22px 22px 18px;font:14px/1.7 "JetBrains Mono",ui-monospace,monospace;box-shadow:0 20px 50px -20px #0008}
+.run .cmd{color:#8b98a5;margin-bottom:10px}
+.run p{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px}
+.run i{color:var(--ok);font-style:normal}
+.run .sum{border-top:1px solid #2a3138;margin-top:12px;padding-top:10px;color:var(--y)}
+section{padding:48px 0;border-top:1px solid var(--line)}
+h2{font-size:28px;line-height:1.1;margin:0 0 24px}
+.job{display:grid;grid-template-columns:200px minmax(0,1fr);gap:8px 32px;padding:18px 0}
+.job+.job{border-top:1px dashed var(--line)}
+.when{color:var(--mute);font-size:14px;font-weight:600}
+.job h3{margin:0;font-size:19px}
+.job .role{margin:2px 0 8px;font-weight:600;color:var(--mute)}
+.job ul{margin:0;padding-left:18px}
+.job li{margin:4px 0}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.skills h3{margin:0 0 10px;font-size:15px;color:var(--mute)}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tags span{border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:14px;font-weight:600}
+.repos{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
+.repo{border:1px solid var(--line);border-radius:12px;padding:16px;text-decoration:none;display:block}
+.repo:hover{background:transparent;border-color:var(--ink)}
+.repo b{display:block;font-size:16px}
+.repo small{color:var(--mute)}
+.repo p{margin:6px 0 0;font-size:14px}
+.contact{display:flex;flex-wrap:wrap;gap:12px 28px;font-weight:600}
+footer{padding:28px 0 40px;color:var(--mute);font-size:14px}
+@media(max-width:800px){header{grid-template-columns:minmax(0,1fr)}.job{grid-template-columns:minmax(0,1fr)}}
+@media print{nav,.btns,.run,#github,footer{display:none}section{padding:16px 0}body{font-size:12px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav><b>Abel de Luna</b><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#github">GitHub</a><a href="#contact">Contact</a></nav>
+
+<header>
+  <div>
+    <h1>Software QA &amp; Development Test Engineer</h1>
+    <p class="lead">8 years in backend development, scalable test automation and hardware/software integration. I build test automation frameworks, CI/CD pipelines and LLM-driven workflows that keep products reliable. Based in Seattle, WA.</p>
+    <div class="btns">
+      <a class="btn p" href="#experience">See my resume</a>
+      <a class="btn" href="https://github.com/AbelDeLuna">GitHub</a>
+      <a class="btn" href="https://www.linkedin.com/in/abel-de-luna">LinkedIn</a>
+    </div>
+  </div>
+  <div class="run" aria-label="Career highlights shown as a passing test run">
+    <div class="cmd">$ pytest career/ -v</div>
+    <p><i>✓</i><span>automated test frameworks in Python, wired into CI/CD (+70% system test coverage)</span></p>
+    <p><i>✓</i><span>LLM + Python content-policy checks (manual review time −60%)</span></p>
+    <p><i>✓</i><span>end-to-end validation for Alexa partner launches</span></p>
+    <p><i>✓</i><span>serverless AWS Lambda pipeline for real-time document validation</span></p>
+    <p><i>✓</i><span>production incident lead with CloudWatch monitoring</span></p>
+    <div class="sum">5 passed · Amazon, Human Longevity, II-VI, FrontSteps</div>
+  </div>
+</header>
+
+<section id="experience">
+  <h2>Experience</h2>
+  <div id="jobs"></div>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="skills">
+    <div><h3>Languages</h3><div class="tags" id="langs"></div></div>
+    <div><h3>Tools and frameworks</h3><div class="tags" id="tools"></div></div>
+  </div>
+</section>
+
+<section id="education">
+  <h2>Education</h2>
+  <div class="job"><div class="when">2016</div><div><h3>California State University, San Marcos</h3><p class="role">Bachelor of Science, Computer Science</p></div></div>
+</section>
+
+<section id="github">
+  <h2>On GitHub</h2>
+  <div class="repos" id="repos"></div>
+  <p><a href="https://github.com/AbelDeLuna">See everything on GitHub</a></p>
+</section>
+
+<section id="contact">
+  <h2>Get in touch</h2>
+  <div class="contact">
+    <a href="mailto:Lunaabel@ProtonMail.com">Lunaabel@ProtonMail.com</a>
+    <a href="https://www.linkedin.com/in/abel-de-luna">linkedin.com/in/abel-de-luna</a>
+    <a href="https://github.com/AbelDeLuna">github.com/AbelDeLuna</a>
+  </div>
+</section>
+
+<footer>© Abel de Luna · deluna.dev</footer>
+</div>
+
+<script>
+{
+  // Resume content: edit here to update the site.
+  const jobs = [
+    {co:"Amazon", role:"Quality Assurance Engineer", place:"Seattle, WA", when:"Aug 2020 – Feb 2026", pts:[
+      "Served as technical lead during production incidents, driving root-cause defect analysis and implementing proactive CloudWatch monitoring to improve system observability, reliability, and reduce repeat issues across customer-facing systems.",
+      "Engineered automated test frameworks in Python and integrated automated checks into CI/CD pipelines, expanding system test coverage by 70% and exceeding mandated requirements.",
+      "Leveraged internal LLM models and Python scripts to automate content policy evaluation and developer submission filtering, reducing manual inspection time by 60% and in most cases removing manual steps completely.",
+      "Ensured high-quality launches for Alexa partner integrations and hardware/service workflows by validating end-to-end service protocols, APIs, and complex device integrations."]},
+    {co:"Human Longevity Inc.", role:"Operations Engineer", place:"San Diego, CA", when:"Oct 2018 – Aug 2020", pts:[
+      "Architected and deployed a serverless AWS Lambda data pipeline for real-time document validation, mitigating HIPAA compliance risks and building scalable, compliant software infrastructure.",
+      "Automated registration processes for high-volume blood specimen records and lab instrumentation data, increasing data integrity and eliminating manual entry errors.",
+      "Executed cross-functional hardware/software root-cause analysis and deployed robust automation tools to resolve complex production incidents in agile environments."]},
+    {co:"II-VI Optical Systems", role:"Software Developer", place:"Murrieta, CA", when:"Jun 2018 – Oct 2018", pts:[
+      "Overhauled backend service architecture to enhance memory usage and decrease runtime processing, addressing high-priority throughput limits across optical telemetry systems.",
+      "Developed a dashboard application to consolidate several individual reports into one location utilizing WFA.",
+      "Collaborated across cross-functional teams, including product, hardware, and ops, to define quality metrics."]},
+    {co:"FrontSteps Inc.", role:"Jr. Software Developer", place:"Carlsbad, CA", when:"Oct 2016 – May 2018", pts:[
+      "Developed tools in JS and Python to expedite a large scale site migration and meet a short and urgent deadline.",
+      "Awarded “Innovate and Fail Forward” achievement for developing various tools to severely improve turnaround time by 40%–80% across testing and operational workflows.",
+      "Implemented automated test cases of web applications through the use of Python’s Selenium WebDriver package."]},
+    {co:"IBM Trusteer", role:"Cyber Security Research Internship", place:"San Marcos, CA", when:"Sep 2014 – Oct 2014", pts:[
+      "5 week intensive program on malware and preventative measures against various systems attacks."]}
+  ];
+  const langs = ["Python","Java","JavaScript","C#","C++","SQL","Shell","XML","JSON"];
+  const tools = ["Git","CI/CD pipelines","REST APIs","TCP/IP","AWS Lambda","CloudWatch","S3","Playwright","Selenium","PyTest","Cypress","Linux/Windows","JUnit","TestNG"];
+  // Shown if GitHub can't be reached; replaced by your latest repos when it can.
+  const fallback = [
+    {name:"pre-work-assignment", language:"TypeScript", description:""},
+    {name:"Coding-Examples", language:"Python", description:"Examples of code I've written to solve various problems"},
+    {name:"HSV-threshold-detection", language:"Python", description:"HSV detection and highlighting"},
+    {name:"FireFoxExtensions", language:"JavaScript", description:"Firefox extensions/plugins I'm creating for personal use"},
+    {name:"exercism", language:"Python", description:"My solutions to exercism problems"},
+    {name:"Music-Player-Group-Project", language:"C++", description:"Music player that downloads youtube link as mp3 and can create a queue of songs to play"}
+  ];
+  const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+  document.getElementById("jobs").innerHTML = jobs.map(j => `
+    <div class="job"><div class="when">${esc(j.when)}<br>${esc(j.place)}</div>
+    <div><h3>${esc(j.co)}</h3><p class="role">${esc(j.role)}</p>
+    <ul>${j.pts.map(p => `<li>${esc(p)}</li>`).join("")}</ul></div></div>`).join("");
+  const tag = a => a.map(t => `<span>${esc(t)}</span>`).join("");
+  document.getElementById("langs").innerHTML = tag(langs);
+  document.getElementById("tools").innerHTML = tag(tools);
+  const repoBox = document.getElementById("repos");
+  const draw = list => repoBox.innerHTML = list.map(r => `
+    <a class="repo" href="https://github.com/AbelDeLuna/${encodeURIComponent(r.name)}">
+      <b>${esc(r.name)}</b><small>${esc(r.language || "")}</small>
+      ${r.description ? `<p>${esc(r.description)}</p>` : ""}</a>`).join("");
+  draw(fallback);
+  fetch("https://api.github.com/users/AbelDeLuna/repos?sort=pushed&per_page=30")
+    .then(r => r.ok ? r.json() : Promise.reject())
+    .then(d => { const own = d.filter(r => !r.fork).slice(0, 6); if (own.length) draw(own); })
+    .catch(() => {});
+}
+</script>
+</body>
+</html>
